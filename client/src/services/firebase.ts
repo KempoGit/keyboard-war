@@ -1,0 +1,33 @@
+import { initializeApp } from 'firebase/app'
+import { getFirestore } from 'firebase/firestore'
+import { getAuth, GoogleAuthProvider, signInWithPopup, signOut } from 'firebase/auth'
+
+/**
+ * Configuración del SDK de Firebase obtenida de las variables de entorno de Vite.
+ * Estas credenciales permiten la conexión directa del cliente al proyecto de Firebase.
+ */
+const firebaseConfig = {
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+}
+
+// Inicializar la aplicación de Firebase en el cliente
+const app = initializeApp(firebaseConfig)
+
+/**
+ * Instancia de base de datos Firestore utilizada para suscribirse a los datos
+ * de usuarios y batallas en tiempo real.
+ */
+export const db = getFirestore(app)
+
+/**
+ * Instancia de Firebase Authentication utilizada para el inicio de sesión con Google.
+ */
+export const auth = getAuth(app)
+
+export { GoogleAuthProvider, signInWithPopup, signOut }
+
