@@ -1,5 +1,5 @@
 {
-  "name": "keys-battle",
+  "name": "keyboard-war",
   "private": true,
   "scripts": {
     "dev:client": "npm run dev --prefix client",

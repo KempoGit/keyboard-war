@@ -20,7 +20,7 @@ import { useIsMobile } from '../../hooks/useIsMobile'
 export function LobbyPage() {
   const { userId, username, error, battle, setPendingRequest, setUserId, setUsername, setBattle } = useGameStore()
   const isMobile = useIsMobile()
-  
+
   /** Lista de líderes del ranking (Top 10) */
   const [leaderboard, setLeaderboard] = useState<{ uid: string; username: string; email: string; points: number }[]>([])
 
@@ -98,7 +98,7 @@ export function LobbyPage() {
 
     // Enviar un latido (heartbeat) al servidor REST cada 30 segundos para mantener la sesión online
     const heartbeatInterval = setInterval(() => {
-      api.heartbeat(userId).catch(() => {})
+      api.heartbeat(userId).catch(() => { })
     }, 30000)
 
     // Al cerrar la pestaña o recargar, avisar inmediatamente al servidor para desconectarse.
@@ -167,7 +167,7 @@ export function LobbyPage() {
             ...styles.title,
             fontSize: isMobile ? 24 : 32,
             letterSpacing: isMobile ? 4 : 6,
-          }}>KEYS BATTLE</h1>
+          }}>KEYBOARD WAR</h1>
           <p style={styles.welcome}>
             welcome, <span style={styles.username}>{username}</span>
             <button onClick={handleLogout} style={styles.logoutBtn}>LOGOUT</button>

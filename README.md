@@ -1,6 +1,6 @@
-# Keys Battle 🥊⌨️
+# Keyboard War 🥊⌨️
 
-**Keys Battle** es un emocionante juego de lucha multijugador en 3D en tiempo real controlado por velocidad de teclado. Los jugadores se enfrentan en un coliseo romano tridimensional, sincronizados mediante Firebase Firestore. Cada jugador debe presionar las teclas correspondientes que aparecen en pantalla para ejecutar combos de golpes (Jabs, Crosses, Hooks) y patadas contra su oponente, mientras acumula puntos para el Ranking Global.
+**Keyboard War** es un emocionante juego de lucha multijugador en 3D en tiempo real controlado por velocidad de teclado. Los jugadores se enfrentan en un coliseo romano tridimensional, sincronizados mediante Firebase Firestore. Cada jugador debe presionar las teclas correspondientes que aparecen en pantalla para ejecutar combos de golpes (Jabs, Crosses, Hooks) y patadas contra su oponente, mientras acumula puntos para el Ranking Global.
 
 El juego está diseñado con compatibilidad móvil completa, soportando tanto gestos táctiles (teclado virtual neon en pantalla) como el teclado nativo de tu teléfono inteligente mediante una perspectiva de cámara cenital optimizada.
 

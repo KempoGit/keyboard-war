@@ -23,7 +23,7 @@ if (!admin.apps.length) {
   admin.initializeApp(
     credential
       ? { credential }
-      : { projectId: process.env.FIREBASE_PROJECT_ID || 'keys-battle' }
+      : { projectId: process.env.FIREBASE_PROJECT_ID || 'keyboard-war' }
   )
 }
 

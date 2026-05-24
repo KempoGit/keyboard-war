@@ -48,20 +48,20 @@ export function UsernameInput() {
       const provider = new GoogleAuthProvider()
       // Forzar que el selector de cuenta de Google se muestre siempre
       provider.setCustomParameters({ prompt: 'select_account' })
-      
+
       // Abrir el popup de autenticación de Google
       const userCredential = await signInWithPopup(auth, provider)
-      
+
       // Obtener el ID token de Firebase Auth
       const idToken = await userCredential.user.getIdToken()
-      
+
       // Registrar/autenticar en el backend
       const result = await api.register(idToken)
-      
+
       // Guardar sesión en Zustand
       setUserId(result.uid)
       setStoreUsername(result.username)
-      
+
       // Guardar sesión en localStorage para persistencia
       localStorage.setItem('kb_userId', result.uid)
       localStorage.setItem('kb_username', result.username)
@@ -84,9 +84,9 @@ export function UsernameInput() {
         ...styles.title,
         fontSize: isMobile ? 28 : 42,
         letterSpacing: isMobile ? 4 : 8,
-      }}>KEYS BATTLE</h1>
+      }}>KEYBOARD WAR</h1>
       <p style={styles.subtitle}>Sign in with Google to fight</p>
-      
+
       <button
         style={{
           ...styles.button,
